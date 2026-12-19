@@ -1,0 +1,10 @@
+#carouselExample {
+    margin: 10px 15px;
+}
+
+#carouselExample .carousel-item img {
+    width: 100%;
+    height: fit-content;
+    object-fit: cover;
+    object-position: center;
+}
